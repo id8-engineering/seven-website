@@ -1,6 +1,6 @@
-# Seven Website
+# Seven nRF9151 Website
 
-Product website for the [Seven](https://github.com/id8-engineering/seven-hardware) IoT prototyping board by ID8 Engineering.
+Product website for the [Seven nRF9151](https://github.com/id8-engineering/seven-hardware) IoT prototyping board by ID8 Engineering.
 
 **Live:** [seven-website.pages.dev](https://seven-website.pages.dev/) *(Cloudflare Pages)*
 
@@ -57,4 +57,4 @@ git push origin master
 
 ## License
 
-Website content © 2026 ID8 Engineering AB. The Seven hardware and firmware it describes are open source — see the respective repositories for their licenses.
+Website content © 2026 ID8 Engineering AB. The Seven nRF9151 hardware and firmware it describes are open source — see the respective repositories for their licenses.
